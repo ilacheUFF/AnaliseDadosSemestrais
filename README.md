@@ -100,7 +100,7 @@ The processing workflow consists of three main steps:
 3.  **Dashboard generation:** An interactive HTML dashboard is generated
     to visualize academic performance and course failure patterns.
 
-## Suggested Repository Structure
+## Repository Structure
 
 ``` text
 project/
@@ -108,7 +108,6 @@ project/
 ├── ResumoSemestres_Anonimo.xlsx
 ├── requirements.txt
 ├── README.md
-├── LICENSE
 └── CITATION.cff
 ```
 
