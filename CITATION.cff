@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software in academic or technical work, please cite it using the information below."
+title: "Student Academic Performance Dashboard"
+type: software
+authors:
+  - family-names: "Salcedo"
+    given-names: "Ivanovich Lache"
+    orcid: "https://orcid.org/0000-0001-6879-5813"
+version: 1.0.0
+date-released: "2026-12-18"
+license: Apache-2.0
+repository-code: "https://github.com/ilacheUFF/AnaliseDadosSemestrais"
